@@ -170,7 +170,7 @@ function layout({ title, desc, path, body, active, ld }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css?v=3a467ffa">
 <script type="application/ld+json">${ORG_LD}</script>
 <script type="application/ld+json">${PAGE_LD({ title, desc, path })}</script>
 <script type="application/ld+json">${BREADCRUMB_LD(path)}</script>
@@ -184,7 +184,7 @@ ${body}
 </main>
 ${path === '/contact' ? '' : ctaSection()}
 ${footer()}
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=db5ef265" defer></script>
 </body>
 </html>`;
 }
