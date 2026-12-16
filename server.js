@@ -404,6 +404,21 @@ function route_(req, res) {
   const urlObj = new URL(req.url, 'http://localhost');
   const route = urlObj.pathname.replace(/\/$/, '') || '/';
 
+  // The blog index links posts as /blog/<slug>, and the posts' canonical URLs
+  // use that shape, but the files live at the root, so every one of those
+  // links 404s. Redirect to where the page actually is, which also keeps the
+  // posts' relative asset paths resolving from the root.
+  if ((req.method === 'GET' || req.method === 'HEAD') && route.startsWith('/blog/')) {
+    const slug = route.slice('/blog/'.length);
+    if (slug && !slug.includes('/') && resolveFile('/' + slug)) {
+      return send(res, 301, '', {
+        Location: '/' + slug + urlObj.search,
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'no-store',
+      });
+    }
+  }
+
   // Pages are served at extensionless paths and reference their assets
   // relatively ("assets/styles.css"). On a trailing-slash URL the browser
   // resolves those against /page/ instead of /, so every asset 404s and the

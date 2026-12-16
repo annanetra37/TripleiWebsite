@@ -38,6 +38,7 @@ Verifiable affiliations: NVIDIA Inception Program · Microsoft for Startups · U
 - [Pricing](https://triplei.io/pricing): Small / Medium / Large plans, feature comparison, pricing FAQ.
 - [About](https://triplei.io/about): Mission, trust and security posture, testimonials, hiring.
 - [Blog](https://triplei.io/blog): ESG guides on CSRD, ESRS, Scope 3 emissions and VSME.
+  - [Scaling ESG Reporting Without Scaling Complexity](https://triplei.io/blog/scaling-esg-reporting-without-scaling-complexity) (Dec 16, 2026): standardising, consolidating and reusing ESG data across multiple entities and frameworks.
 - [Contact](https://triplei.io/contact): Demo request and ESG needs assessment.
 - [White paper](https://triplei.io/white-paper): ESG Intelligence Platform Overview (PDF, 9 pages) — architecture, framework coverage, rollout.
 - [What Triple I is](https://triplei.io/#what-is-triple-i): plain-language definition, category and key facts.
