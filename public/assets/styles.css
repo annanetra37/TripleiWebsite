@@ -619,7 +619,7 @@ body.nav-open .site-header{position:fixed;top:0;left:0;right:0;z-index:50;
 /* The default hero is built for transparent SVG diagrams: padded and sitting
    on a mint panel. A finished banner image needs the opposite — edge to edge,
    its own artwork, no frame. */
-.article-hero.is-banner img{height:auto;aspect-ratio:16/9;object-fit:cover;
+.article-hero.is-banner img{height:auto;aspect-ratio:auto;object-fit:contain;
   padding:0;background:none;border:none}
 .article-body{max-width:760px;padding-block:var(--space-10)}
 .article-body p{margin:0 0 var(--space-5);font-size:1.06rem;line-height:1.75;color:var(--text-body);text-wrap:pretty}
